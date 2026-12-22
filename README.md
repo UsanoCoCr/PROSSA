@@ -21,6 +21,6 @@ If you use PROSSA, please cite the paper in your bibliography using its full tit
   title = {{Probe, Rollout, and Distill: Proactive Sim-to-Real Skill Adaptation for Humanoid VLAs}},
   year  = {2026},
   month = dec,
-  url   = {https://github.com/UsanoCoCr/Probe-Rollout-and-Distill-Proactive-Sim-to-Real-Skill-Adaptation-for-Humanoid-VLAs}
+  url   = {https://github.com/UsanoCoCr/PROSSA}
 }
 ```
