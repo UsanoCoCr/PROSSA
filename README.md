@@ -10,6 +10,8 @@ The system probes a pretrained vision-language-action policy in simulation, gene
 
 ## Citation
 
+If you use PROSSA, please cite the paper in your bibliography using its full title, year, and repository URL. In LaTeX, add [CITATION.bib](./CITATION.bib) to your bibliography and use `\cite{prossa2026}`.
+
 *Probe, Rollout, and Distill: Proactive Sim-to-Real Skill Adaptation for Humanoid VLAs*. (2026, December 22). GitHub. https://github.com/UsanoCoCr/PROSSA
 
 [Download BibTeX](https://raw.githubusercontent.com/UsanoCoCr/PROSSA/main/CITATION.bib) · [Download RIS](https://raw.githubusercontent.com/UsanoCoCr/PROSSA/main/CITATION.ris) · [Original PDF](https://github.com/UsanoCoCr/PROSSA/blob/c2765442036ad5c30af27cbdeef6f6ea17f8d7dc/PROSSA.pdf)
