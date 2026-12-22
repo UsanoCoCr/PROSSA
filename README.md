@@ -4,7 +4,9 @@
 
 The system probes a pretrained vision-language-action policy in simulation, generates corrective motions with a simulation teacher, and distills those corrections into lightweight branches while keeping the original policy frozen.
 
-[Read the paper](./PROSSA.pdf) · [Download PDF](https://raw.githubusercontent.com/UsanoCoCr/Probe-Rollout-and-Distill-Proactive-Sim-to-Real-Skill-Adaptation-for-Humanoid-VLAs/main/PROSSA.pdf)
+[Project page](https://usanococr.github.io/Probe-Rollout-and-Distill-Proactive-Sim-to-Real-Skill-Adaptation-for-Humanoid-VLAs/) · [Read the paper](./PROSSA.pdf) · [Download PDF](https://raw.githubusercontent.com/UsanoCoCr/Probe-Rollout-and-Distill-Proactive-Sim-to-Real-Skill-Adaptation-for-Humanoid-VLAs/main/PROSSA.pdf)
+
+[![PROSSA probes a humanoid policy, generates corrective motions, and distills them into a frozen backbone.](./overview.png)](https://usanococr.github.io/Probe-Rollout-and-Distill-Proactive-Sim-to-Real-Skill-Adaptation-for-Humanoid-VLAs/)
 
 ## Citation
 
